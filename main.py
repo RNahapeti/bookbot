@@ -1,3 +1,5 @@
+from stats import word_count
+
 def main():
     file_path = "books/frankenstein.txt"
     book_text = get_book_text(file_path) # Assign whole book as string to book_text.
@@ -9,9 +11,5 @@ def get_book_text(file_path):
         book_text = f.read()
     return book_text
 
-def word_count(text):
-    word_list = text.split()
-    num_words = len(word_list)
-    return num_words
 
 main()
