@@ -9,7 +9,7 @@ def main():
 
     print(f"Found {num_words} total words") # Test if word count function works as intended.
     print(num_char) # Test if character count funciton works as intended.
-    print(sorted_list)
+    print(sorted_list) # Test if sorted dictionary list funciton works as intended.
     
 def get_book_text(file_path):
     with open(file_path) as f:
