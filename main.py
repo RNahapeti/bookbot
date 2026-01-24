@@ -1,7 +1,9 @@
+import sys
 from stats import word_count, char_count, char_sort
 
 def main():
-    file_path = "books/frankenstein.txt"
+    arg_check()
+    file_path = sys.argv[1]
     book_text = get_book_text(file_path) # Assign whole book as string to book_text.
     num_words = word_count(book_text) # Assign word count to variable.
     num_char = char_count(book_text) # Assign character count to variable.
@@ -21,5 +23,9 @@ def get_book_text(file_path):
         book_text = f.read()
     return book_text
 
+def arg_check():
+    if len(sys.argv) != 2:
+        print("Usage: python3 main.py <path_to_book>")
+        sys.exit(1)
 
 main()
